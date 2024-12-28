@@ -22,5 +22,5 @@ This website aims to copy the [Todoist](https://app.todoist.com) website and cus
 # Project Overview
 For an overview and project features, please refer to [[Project Overview]].
 
-## Technical
+# Technical
 For technical aspects of the project, please refer to [[Technical Documentation]].

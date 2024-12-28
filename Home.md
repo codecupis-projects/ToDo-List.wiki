@@ -1,3 +1,5 @@
+![Todoist_Logo](https://lh3.googleusercontent.com/hkumTTPyHYg9dYOO2sYCss8lTPyx3REfwuUhzkCEI3siqycdNIFLBnV60mhSDndDMYg)
+
 This website aims to copy the [Todoist](https://app.todoist.com) website and customize it according to our needs.
 
 # Vision

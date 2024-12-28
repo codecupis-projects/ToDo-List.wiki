@@ -24,3 +24,9 @@ For an overview and project features, please refer to [[Project Overview]].
 
 # Technical
 For technical aspects of the project, please refer to [[Technical Documentation]].
+
+# Design
+UI/UX guidelines and wireframes...
+
+# Project Management
+We use [Trello](https://trello.com/) for managing our tasks. Check our [Project Board](https://trello.com/b/uDFRGcGU/todo-list-website).

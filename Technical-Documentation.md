@@ -31,8 +31,8 @@ Frameworks, tools, and technologies we use for our project:
 - [Learn Git Flow](https://www.youtube.com/watch?v=Aa8RpP0sf-Y)
   ![Git Flow Diagram](https://www.gitkraken.com/wp-content/uploads/2021/03/git-flow-4.svg)
 - Similar to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), we write our commit messages like so:
-  - Add/Change something: `feat: add footer to the landing page`
-  - Fix something: `fix: fix authentication issue in the sign-in function`
+  - Add/Change something: `feat: message`. Example: `feat: add footer to the landing page`
+  - Fix something: `fix: message`. Example: `fix: fix authentication issue in the sign-in function`
 
 # Testing
 Test cases and tools... will be completed

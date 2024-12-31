@@ -8,7 +8,14 @@ We define our technical guidelines, information, and decisions here.
 - Only use comments to describe the reason behind your code. Not the obvious.
 
 # Project Structure
-...
+```
+├── blabla
+│   ├── anotherblabla
+│   └── another
+└── blabbla
+     └── blabla
+
+```
 
 # Technology Stack
 What frameworks, tools, and technologies we use for our project.

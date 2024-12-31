@@ -9,12 +9,14 @@ We define our technical guidelines, information, and decisions here.
 # Project Structure
 ```
 root
-├── blabla
-│   ├── anotherblabla
-│   └── another
-└── blabbla
-     └── blabla
-
+├── assets # Include art files like fonts, images, etc
+├── components
+├── pages
+├── scripts
+├── styles
+├── components.js
+├── global.css
+└── index.html
 ```
 
 # Technology Stack

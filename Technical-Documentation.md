@@ -50,6 +50,7 @@ In simple terms, our product versions will be `MAJOR.MINOR.PATCH` like `0.1.0` o
 # Development Workflow
 [Workflow](https://docs.google.com/presentation/d/1Jsr80_rRkYyhtNWCgR8NIih83uzBCRso55l--2O34Io/edit#slide=id.g32270a3bcc4_0_0)
 Descriptions:
+
 - Start Task:
   - Moves the task from ToDO to Doing.
   - Creates a feature branch of the develop branch with the `developerName-taskName` name.

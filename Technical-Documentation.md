@@ -49,22 +49,4 @@ In simple terms, our product versions will be `MAJOR.MINOR.PATCH` like `0.1.0` o
 
 # Development Workflow
 [Workflow](https://docs.google.com/presentation/d/1Jsr80_rRkYyhtNWCgR8NIih83uzBCRso55l--2O34Io/edit#slide=id.g32270a3bcc4_0_0)
-Descriptions:
-
-- Start Task:
-  - Moves the task from ToDO to Doing.
-  - Creates a feature branch of the develop branch with the `developerName-taskName` name.
-- Develop: Commits on git.
-- Finish Task:
-  - Moves the task from Doing to Done.
-  - Creates a pull request in the GitHub.
-- Review Task: Checks if it's OK.
-- Accept Task:
-  - Moves the task from Done to Accepted.
-  - Accepts pull request: Merges the feature branch with the develop branch.
-- Reject Task:
-  - Moves the task from Done to Rejected.
-  - Tells the developer the issues to fix: With comments on the task, pull request, telegram, or on meets.
-- Fix Issues of Task:
-  - Moves the task from Rejected to Doing.
-  - Continues working on the feature branch.
+[Workflo Description](https://docs.google.com/presentation/d/1Jsr80_rRkYyhtNWCgR8NIih83uzBCRso55l--2O34Io/edit#slide=id.g32270a3bcc4_0_27)

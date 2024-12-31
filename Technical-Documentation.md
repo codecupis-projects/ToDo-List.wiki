@@ -1,6 +1,6 @@
 We define our technical guidelines, information, and decisions here.
 
-# Conding Conventions
+# Coding Conventions
 - [Java Script Style Guide](https://www.w3schools.com/js/js_conventions.asp)
 - We use [BEM](https://getbem.com/) for meaningful tags. [This video](https://www.youtube.com/watch?v=u-XKw585KqY) is also very helpful.
 - [Naming Convention]()

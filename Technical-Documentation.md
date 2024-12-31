@@ -30,7 +30,9 @@ Frameworks, tools, and technologies we use for our project:
 # Git Conventions
 - [Learn Git Flow](https://www.youtube.com/watch?v=Aa8RpP0sf-Y)
   ![Git Flow Diagram](https://www.gitkraken.com/wp-content/uploads/2021/03/git-flow-4.svg)
-- We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
+- Similar to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), we message our commits like so:
+  - Add/Change something: `feat: add footer to the landing page`
+  - Fix something: `fix: fix authentication issue in the sign-in function`
 
 # Testing
 Test cases and tools... will be completed

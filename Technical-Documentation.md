@@ -9,6 +9,7 @@ We define our technical guidelines, information, and decisions here.
 
 # Project Structure
 ```
+root
 ├── blabla
 │   ├── anotherblabla
 │   └── another

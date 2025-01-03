@@ -10,16 +10,96 @@ We define our technical guidelines, information, and decisions here.
 - Only use comments to describe the reason behind your code. Not the obvious.
 
 # Folder Structure
-```
-root
-├── assets # Include art files like fonts, images, etc
-├── components
-├── pages
-├── scripts
-├── styles
-├── components.js
-├── global.css
-└── index.html
+```txt
+\Root
+│   index.html
+│   
+├───assets
+│   ├───fonts
+│   ├───icons
+│   └───images
+├───components
+│   ├───aboutus
+│   │       componenty.html
+│   │       componentz.html
+│   │       
+│   ├───auth
+│   │   ├───singin
+│   │   │       componenty.html
+│   │   │       componentz.html
+│   │   │       
+│   │   └───singup
+│   │           componenty.html
+│   │           componentz.html
+│   │
+│   ├───contactus
+│   │       componenty.html
+│   │       componentz.html
+│   │
+│   └───shared-ui
+│           layout.html
+│
+├───pages
+│   ├───aboutus
+│   │       components.js
+│   │       index.html
+│   │
+│   ├───auth
+│   │   ├───singin
+│   │   │       components.js
+│   │   │       index.html
+│   │   │
+│   │   └───singup
+│   │           components.js
+│   │           index.html
+│   │
+│   └───contactus
+│           components.js
+│           index.html
+│
+├───scripts
+│   │   components.js
+│   │
+│   ├───aboutus
+│   │       component1.js
+│   │       component2.js
+│   │
+│   ├───auth
+│   │   ├───signin
+│   │   │       component1.js
+│   │   │       component2.js
+│   │   │
+│   │   └───signup
+│   │           component1.js
+│   │           component2.js
+│   │
+│   ├───contactus
+│   │       component1.js
+│   │       component2.js
+│   │
+│   └───functions
+│           sharedscripts.js
+│
+└───styles
+    │   global.css
+    │
+    ├───aboutus
+    │       component1.css
+    │       component2.css
+    │
+    ├───animations
+    ├───auth
+    │   ├───signin
+    │   │       component1.css
+    │   │       component2.css
+    │   │
+    │   └───signup
+    │           component1.css
+    │           component2.css
+    │
+    └───contactus
+            component1.css
+            component2.css
 ```
 
 # Technology Stack

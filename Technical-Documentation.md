@@ -100,19 +100,28 @@ We define our technical guidelines, information, and decisions here.
             component2.css
 ```
 
-### assets 
-`assets` folder is includes fonts , icons and images folders
+### Assets
+The `assets` folder includes icons, images, and fonts folders
 
-### components
-`components` folder is includes folders every pages and each folder includes page's each components
+### Components
+The `components` folder contains folders, each folder contains the components of each page, and the name of the folder is determined according to the page.
+-The shared-ui folder contains components that are shared between 2 or more pages
 
-### pages
-`pages` folder is includes folders every pages and each folder includes `components.js` & `index.html`
-- `components.js` (load components for every page)
-- `index.html` (is a page html document)
+### Scripts
+The `scripts` folder contains folders, each folder contains the scripts of each page , and the name of the folder is determined according to the page
+The functions folder contains scripts that we can use in different pages
 
-### scripts
-`scripts` folder is includes for every page
+### Styles
+The `styles` folder is like the structure of components and scripts folders, with the difference that the styles for each page are inside them, and the other difference is related to the animations folder, where we defined the animations.
+
+### global.css
+`golbal.css` We put the styles related to the whole project here
+
+### index.html 
+is landing page
+
+### components.js
+Loads landingpage components
 
 
 

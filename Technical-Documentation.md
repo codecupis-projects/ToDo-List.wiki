@@ -102,6 +102,9 @@ We define our technical guidelines, information, and decisions here.
             component2.css
 ```
 
+### assets folder
+assets is includes fonts , icons and images folders
+
 # Technology Stack
 Frameworks, tools, and technologies we use for our project:
 - Pure HTML, CSS, and JavaScript.

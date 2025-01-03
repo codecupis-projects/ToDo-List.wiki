@@ -112,7 +112,7 @@ We define our technical guidelines, information, and decisions here.
 - `index.html` (is a page html document)
 
 ### scripts
-`scripts` folder is includes
+`scripts` folder is includes for every page
 
 
 

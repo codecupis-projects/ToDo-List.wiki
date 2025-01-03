@@ -12,6 +12,8 @@ We define our technical guidelines, information, and decisions here.
 # Folder Structure
 ```txt
 \Root
+│   components.js
+│   global.css
 │   index.html
 │   
 ├───assets
@@ -27,7 +29,7 @@ We define our technical guidelines, information, and decisions here.
 │   │   ├───singin
 │   │   │       componenty.html
 │   │   │       componentz.html
-│   │   │       
+│   │   │
 │   │   └───singup
 │   │           componenty.html
 │   │           componentz.html
@@ -35,7 +37,7 @@ We define our technical guidelines, information, and decisions here.
 │   ├───contactus
 │   │       componenty.html
 │   │       componentz.html
-│   │
+│   │       
 │   └───shared-ui
 │           layout.html
 │
@@ -58,8 +60,6 @@ We define our technical guidelines, information, and decisions here.
 │           index.html
 │
 ├───scripts
-│   │   components.js
-│   │
 │   ├───aboutus
 │   │       component1.js
 │   │       component2.js
@@ -81,8 +81,6 @@ We define our technical guidelines, information, and decisions here.
 │           sharedscripts.js
 │
 └───styles
-    │   global.css
-    │
     ├───aboutus
     │       component1.css
     │       component2.css
@@ -102,8 +100,21 @@ We define our technical guidelines, information, and decisions here.
             component2.css
 ```
 
-### assets folder
-assets is includes fonts , icons and images folders
+### assets 
+`assets` folder is includes fonts , icons and images folders
+
+### components
+`components` folder is includes folders every pages and each folder includes page's each components
+
+### pages
+`pages` folder is includes folders every pages and each folder includes `components.js` & `index.html`
+- `components.js` (load components for every page)
+- `index.html` (is a page html document)
+
+### scripts
+`scripts` folder is includes
+
+
 
 # Technology Stack
 Frameworks, tools, and technologies we use for our project:

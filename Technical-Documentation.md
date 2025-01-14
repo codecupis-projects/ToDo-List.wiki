@@ -9,6 +9,12 @@ We define our technical guidelines, information, and decisions here.
 - Use self-explaining codes: meaningful class, function, and variable names.
 - Only use comments to describe the reason behind your code. Not the obvious.
 
+# Naming Conventions
+- Avoid spaces in folder and file names.
+- [What is camelCase, PascalCase, snake_case, and kebab-case](https://www.youtube.com/watch?v=H1lNGLBqi6o)
+- Folders: `camelCase`. Example: `aboutUs`, `authPage`.
+- Files: `camelCase` and `_` for further separation (instead of space). Example: `icon_team.ico`, `page_aboutUs.html`, `main.css`.
+
 # Folder Structure
 ```txt
 \Root

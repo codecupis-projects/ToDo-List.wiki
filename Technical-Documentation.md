@@ -6,15 +6,13 @@ We define our technical guidelines, information, and decisions here.
 - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
 - [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
 - We use [BEM](https://getbem.com/) for meaningful tags. [This video](https://www.youtube.com/watch?v=u-XKw585KqY) is also very helpful.
+- Use `kebab-case` for HTML tag ids. Example: `main-container`, `user-profile`.
 - Use self-explaining codes: meaningful class, function, and variable names.
 - Only use comments to describe the reason behind your code. Not the obvious.
 
 # Folder & File Naming Conventions
-- All lowercase.
-- No spaces.
-- Only letters, numbers & dashes: Use dashes (-) to separate words.
-- Folder Examples: `assets`, `pages`, `about-us`, `icon-team.ico`, ``
-- Folder Examples: `main.css`, `icon-team.ico`, `about-us.html`, `logo-main.png`
+- Only letters, numbers & dashes.
+- `kebab-case`. Example: `assets`, `pages`, `about-us`, `main.css`, `icon-team.ico`, `about-us.html`.
 - [More Info](https://learntheweb.courses/topics/naming-conventions/)
 
 # Folder Structure

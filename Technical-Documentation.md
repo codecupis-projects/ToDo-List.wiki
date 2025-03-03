@@ -16,120 +16,105 @@ We define our technical guidelines, information, and decisions here.
 - [More Info](https://learntheweb.courses/topics/naming-conventions/)
 
 # Folder Structure
-```txt
-\Root
-│   components.js
-│   global.css
-│   index.html
-│   
-├───assets
-│   ├───fonts
-│   ├───icons
-│   └───images
-├───components
-│   ├───aboutus
-│   │       componenty.html
-│   │       componentz.html
-│   │       
-│   ├───auth
-│   │   ├───singin
-│   │   │       componenty.html
-│   │   │       componentz.html
-│   │   │
-│   │   └───singup
-│   │           componenty.html
-│   │           componentz.html
-│   │
-│   ├───contactus
-│   │       componenty.html
-│   │       componentz.html
-│   │       
-│   └───shared-ui
-│           layout.html
-│
-├───pages
-│   ├───aboutus
-│   │       components.js
-│   │       index.html
-│   │
-│   ├───auth
-│   │   ├───singin
-│   │   │       components.js
-│   │   │       index.html
-│   │   │
-│   │   └───singup
-│   │           components.js
-│   │           index.html
-│   │
-│   └───contactus
-│           components.js
-│           index.html
-│
-├───scripts
-│   ├───aboutus
-│   │       component1.js
-│   │       component2.js
-│   │
-│   ├───auth
-│   │   ├───signin
-│   │   │       component1.js
-│   │   │       component2.js
-│   │   │
-│   │   └───signup
-│   │           component1.js
-│   │           component2.js
-│   │
-│   ├───contactus
-│   │       component1.js
-│   │       component2.js
-│   │
-│   └───functions
-│           sharedscripts.js
-│
-└───styles
-    ├───aboutus
-    │       component1.css
-    │       component2.css
-    │
-    ├───animations
-    ├───auth
-    │   ├───signin
-    │   │       component1.css
-    │   │       component2.css
-    │   │
-    │   └───signup
-    │           component1.css
-    │           component2.css
-    │
-    └───contactus
-            component1.css
-            component2.css
+
+## Root
+Structure of the website.
+- `custom-elements.json`: Information of custom HTML tags (we defined in the `components` folder) to be shown/detected by the `visual studio code` editor.
+- `index.html`: Website's start page.
+- `README.md`: Project information.
+- Other folders are explained in the next sections.
+``` txt
+root
+├── assets
+├── components
+├── pages
+├── scripts
+├── styles
+├── custom-elements.json
+├── index.html
+└── README.md
 ```
 
-### Assets
-The `assets` folder includes icons, images, and fonts folders
+## Assets
+Shared art files
+```txt
+assets
+├── fonts
+├── icons
+└── images
+```
 
-### Components
-The `components` folder contains folders, each folder contains the components of each page, and the name of the folder is determined according to the page.
--The shared-ui folder contains components that are shared between 2 or more pages
+## Components
+Reusable parts of the website as [web components](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3D2I7uX8m0Ta0%26pp%3DygUQI2NvbXBvbmVudG1ha2luZw%253D%253D&ved=2ahUKEwiF28T71O6LAxVjh_0HHSf0BZkQwqsBegQIQxAF&usg=AOvVaw0B35A0ivJ7hcvfEQ2CMuMh).
 
-### Scripts
-The `scripts` folder contains folders, each folder contains the scripts of each page , and the name of the folder is determined according to the page
-The functions folder contains scripts that we can use in different pages
+You can duplicate the `template` folder as a starting point to create your component.
+```txt
+components
+├── template
+├── component1
+├── component2
+└── ...
+```
 
-### Styles
-The `styles` folder is like the structure of components and scripts folders, with the difference that the styles for each page are inside them, and the other difference is related to the animations folder, where we defined the animations.
+### A Component
+Structure of a component folder.
+- `component.js`: The core of our component. Connects the HTML, CSS, and JS together and define it as a custom HTML tag.
+- `styles.css`: Styles of this component. Only applied to this component.
+- `template.html`: HTML structure of this component.
+- `test`: Put your tests here. For example, the `page.html` contains `<my-component>` tag in a page to test it.
+```txt
+my-component
+├── src
+│   ├── component.js
+│   ├── styles.css
+│   └── template.html
+└── tests
+    └── page.html   
+```
 
-### global.css
-`golbal.css` We put the styles related to the whole project here
+## Pages
+Root pages of the website with their unique URLs.
 
-### index.html 
-is landing page
+You can duplicate the `template` folder as a starting point to create your component.
+```txt
+pages
+├─── template
+├─── page1
+├─── page2
+└─── ...
+```
 
-### components.js
-Loads landingpage components
+### A Page
+Structure of a page folder.
+- `index.html`: Page's HTML structure.
+- `script.js`: Page's Javascript codes. (Optional)
+- `styles.css`: Page's styles. (Optional)
+```txt
+my-page
+├── index.html 
+├── script.js
+└── styles.css
+```
 
+## Scripts
+Shared scripts on the website.
+- `components.js`: Utility codes to help define components of the website.
+```txt
+scripts
+├── components.js
+└── ...
+```
 
+## Styles
+Shared styles on the website.
+- `global.css`: Shared styles for the entire website.
+- `rest.css`: Resets the style to the default values. It's also included in the `global.css`.
+```txt
+scripts
+├── global.css
+├── reset.css
+└── ...
+```
 
 # Technology Stack
 Frameworks, tools, and technologies we use for our project:
